@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#064e3b" />
+      <stop offset="100%" stop-color="#022c22" />
+    </linearGradient>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fbbf24" />
+      <stop offset="100%" stop-color="#d97706" />
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="108" fill="url(#bgGrad)" />
+  
+  <!-- Outer Ring -->
+  <circle cx="256" cy="230" r="140" fill="none" stroke="url(#goldGrad)" stroke-width="8" opacity="0.8" />
+  
+  <!-- Shield Emblem -->
+  <path d="M256 120 L350 160 C350 260 256 320 256 330 C256 320 162 260 162 160 Z" 
+        fill="#047857" stroke="url(#goldGrad)" stroke-width="10" />
+        
+  <!-- Star in Center -->
+  <polygon points="256,170 268,206 306,206 275,228 287,264 256,242 225,264 237,228 206,206 244,206" 
+           fill="url(#goldGrad)" />
+           
+  <!-- Arabic Text: فرسان -->
+  <text x="256" y="420" text-anchor="middle" fill="#ffffff" font-family="sans-serif" font-size="64" font-weight="bold" letter-spacing="2">فُرسان</text>
+  <text x="256" y="460" text-anchor="middle" fill="#fbbf24" font-family="sans-serif" font-size="22" font-weight="600">الاستلام المدرسي الآمن</text>
+</svg>
